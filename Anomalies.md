@@ -13,3 +13,7 @@ Note that the diff images in this section are calculated by `DiffColor[channel] 
     Notice the bright highlight in the new image on the top of the outermost yellow sphere, and the lack of a highlight on the innermost sphere, the diff image shows a dark spot and bright spot respectively. 
 
     This could be caused by an error in the Phong class, the Dielectric class, or any of their associated BRDFs or BTDFs.  This needs further testing to figure out, but does not seem to be too serious which makes it low priority.
+
+    The slight color tint in the diff indicates that my Dielectric class is not producing identical results to the book's tracer, this could be due to a bug or possibly the lossy compression of the books JPEG format.
+
+    The other differences are mainly noise details that don't matter.
