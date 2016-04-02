@@ -2,7 +2,7 @@ There are some differences between the books downloadable images and the images 
 
 Note that the diff images in this section are calculated by `DiffColor[channel] = 127+(Original[channel]-NewImage[channel)/2` This creates an image that is middle gray where there is no difference, brighter where the original is brighter and darker where the new image is brighter. 
 
-1 The first problem I noticed was that there's an unusual specular highlight in my figure 28.15(a).  
+1. The first problem I noticed was that there's an unusual specular highlight in my figure 28.15(a).  
 
     This was the original image ![original image](./images/anomalies/Figure28.15(a).jpg)
 
