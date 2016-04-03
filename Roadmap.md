@@ -2,7 +2,6 @@
 The planned features for this project are many, however it is mostly worked on in spare time, so progress is slow.  
 
 - In progress, Book Exercise Features
-    - 3.9, Error checking and handling. Currently program just prints exceptions which may not be visible to the user.
     - 4.1, Trace function 4.1: f(x,y)=1/2(1+sin(x^2y^2)) 
     - 9 Camera features
         - 9.4 Allow user to specify view direction
@@ -12,7 +11,6 @@ The planned features for this project are many, however it is mostly worked on i
         - 9.8 Implement camera-space transformations (pitch, yaw, translations)
     - 11.10 Correct square fisheye camera projection
     - 11.14 Cylindrical camera implementation.
-    - 14.10 Same as 4.1
     - 14.12 Change tone mapping from constant to user specified. This will be implemented with has-a relationship rather than inheritance as the exercise mentions.
     - 15.10 Implement Blinn model highlights
     - 15.11 Implement Plastic material
@@ -61,4 +59,6 @@ Completed:
 - 9.3 (Complete) Allow user to specify up vector
 - 16.7 (Complete) optional shadow cast
 - 24.22 (Complete) Upgrade area light shade to work recursively. For reflective objects
+- 3.9, Error checking and handling. Currently program just prints exceptions which may not be visible to the 
+- 14.10 Same as 4.1
 
