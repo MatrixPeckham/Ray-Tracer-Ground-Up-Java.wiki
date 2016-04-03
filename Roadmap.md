@@ -22,11 +22,11 @@ The planned features for this project are many, however it is mostly worked on i
     - 18.10 Surface area independent area light power
     - 21.15 Transformable area lights
     - 22.11 Implement Bounding Volume Hierarchy
-    - 24
+    - 24 Reflective features
         - 24.7 Reflective material that does not have a direct lighting component    
         - 24.19 Implement paraboloid. Book claims website will have sample, but it does not. 
         - 24.22 (Complete) Upgrade area light shade to work recursively. For reflective objects
-    - 28
+    - 28 Dielectric features
         - 28.28 Glass of water with rounded bottom and rounded interior bottom
         - 28.34 Flat Bottomed fish bowl
         - 28.35 Flat bottomed rounded edged fish bowl
@@ -34,13 +34,13 @@ The planned features for this project are many, however it is mostly worked on i
         - 28.40 Adaptive depth control or ray culling
         - 28.41 Fresnel reflector
         - 28.42 Glossy transmitter
-    - 29
+    - 29 Texture Image Features
         - 29.2 Mappings for tiling or partially mapping an image to an object
         - 29.3 Toroidal mapping (using parametric torus primitive this may not work well)
         - 29.7 Semi-transparent earth. (Could be implemented as clip map, but says to see 31.17 which is a texture for material selection.
         - 29.10 (Partially Complete, JPEG, PNG, BMP, GIF (javax.imageio.ImageIO default readers) my own PPM reader implementation (Any BufferedImage)) Read other image types.
     - 30.9 Implement more checkered material classes.
-    - 31
+    - 31 Procedural texture features
         - 31.15 Multiplicative texture.
         - 31.16 Texture chooser texture.
         - 31.17 31.15 and 31.16 for materials
