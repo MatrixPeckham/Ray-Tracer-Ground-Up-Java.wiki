@@ -5,7 +5,6 @@ The planned features for this project are many, however it is mostly worked on i
     - 3.9, Error checking and handling. Currently program just prints exceptions which may not be visible to the user.
     - 4.1, Trace function 4.1: f(x,y)=1/2(1+sin(x^2y^2)) 
     - 9 Camera features
-        - 9.3 (Complete) Allow user to specify up vector
         - 9.4 Allow user to specify view direction
         - 9.5 Allow user to specify field of view in degrees
         - 9.6 Adjust camera and viewport based on field of view and resolution.
@@ -18,14 +17,12 @@ The planned features for this project are many, however it is mostly worked on i
     - 15.10 Implement Blinn model highlights
     - 15.11 Implement Plastic material
     - 16.5 Clip maps, book claims website will have sample code, it does not.  Should be able to do it anyway
-    - 16.7 (Complete) optional shadow cast
     - 18.10 Surface area independent area light power
     - 21.15 Transformable area lights
     - 22.11 Implement Bounding Volume Hierarchy
     - 24 Reflective features
         - 24.7 Reflective material that does not have a direct lighting component    
         - 24.19 Implement paraboloid. Book claims website will have sample, but it does not. 
-        - 24.22 (Complete) Upgrade area light shade to work recursively. For reflective objects
     - 28 Dielectric features
         - 28.28 Glass of water with rounded bottom and rounded interior bottom
         - 28.34 Flat Bottomed fish bowl
@@ -59,3 +56,9 @@ The planned features for this project are many, however it is mostly worked on i
 
 
 Some of these things are features that require somewhat large changes to the code base, other should be easy to add.  Many of the features mentioned here are implemented in the book Physically Based Rendering, another ray tracing book.  Some of the features in that book should be fairly straight forward to implement in this code base, and others may be much more difficult as the two books use pretty different architectures.  
+
+Completed:
+- 9.3 (Complete) Allow user to specify up vector
+- 16.7 (Complete) optional shadow cast
+- 24.22 (Complete) Upgrade area light shade to work recursively. For reflective objects
+
