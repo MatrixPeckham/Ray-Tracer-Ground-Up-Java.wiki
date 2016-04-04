@@ -2,7 +2,6 @@
 The planned features for this project are many, however it is mostly worked on in spare time, so progress is slow.  
 
 - In progress, Book Exercise Features
-    - 4.1, Trace function 4.1: f(x,y)=1/2(1+sin(x^2y^2)) 
     - 9 Camera features
         - 9.4 Allow user to specify view direction
         - 9.5 Allow user to specify field of view in degrees
@@ -61,4 +60,5 @@ Completed:
 - 24.22 (Complete) Upgrade area light shade to work recursively. For reflective objects
 - 3.9, Error checking and handling. Currently program just prints exceptions which may not be visible to the 
 - 14.10 Same as 4.1
+- 4.1, Trace function 4.1: f(x,y)=1/2(1+sin(x^2y^2)) 
 
