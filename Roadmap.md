@@ -8,7 +8,6 @@ The planned features for this project are many, however it is mostly worked on i
         - 9.8 Implement camera-space transformations (pitch, yaw, translations)
     - 11.10 Correct square fisheye camera projection
     - 11.14 Cylindrical camera implementation.
-    - 14.12 Change tone mapping from constant to user specified. This will be implemented with has-a relationship rather than inheritance as the exercise mentions.
     - 15.10 Implement Blinn model highlights
     - 15.11 Implement Plastic material
     - 16.5 Clip maps, book claims website will have sample code, it does not.  Should be able to do it anyway
@@ -56,6 +55,7 @@ Completed:
 - 9.3 (Complete) Allow user to specify up 
 - 9.4 (Complete) Allow user to specify view 
 - 9.7 (Complete) Implement roll angle.
+- 14.12 Change tone mapping from constant to user specified. This will be implemented with has-a relationship rather than inheritance as the exercise mentions.
 - 16.7 (Complete) optional shadow cast
 - 24.22 (Complete) Upgrade area light shade to work recursively. For reflective objects
 - 3.9, Error checking and handling. Currently program just prints exceptions which may not be visible to the 
