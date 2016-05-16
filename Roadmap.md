@@ -3,10 +3,8 @@ The planned features for this project are many, however it is mostly worked on i
 
 - In progress, Book Exercise Features
     - 9 Camera features
-        - 9.4 Allow user to specify view direction
         - 9.5 Allow user to specify field of view in degrees
         - 9.6 Adjust camera and viewport based on field of view and resolution.
-        - 9.7 (Partial, functions exist but do nothing) Implement roll angle.
         - 9.8 Implement camera-space transformations (pitch, yaw, translations)
     - 11.10 Correct square fisheye camera projection
     - 11.14 Cylindrical camera implementation.
@@ -55,7 +53,9 @@ The planned features for this project are many, however it is mostly worked on i
 Some of these things are features that require somewhat large changes to the code base, other should be easy to add.  Many of the features mentioned here are implemented in the book Physically Based Rendering, another ray tracing book.  Some of the features in that book should be fairly straight forward to implement in this code base, and others may be much more difficult as the two books use pretty different architectures.  
 
 Completed:
-- 9.3 (Complete) Allow user to specify up vector
+- 9.3 (Complete) Allow user to specify up 
+- 9.4 (Complete) Allow user to specify view 
+- 9.7 (Complete) Implement roll angle.
 - 16.7 (Complete) optional shadow cast
 - 24.22 (Complete) Upgrade area light shade to work recursively. For reflective objects
 - 3.9, Error checking and handling. Currently program just prints exceptions which may not be visible to the 
