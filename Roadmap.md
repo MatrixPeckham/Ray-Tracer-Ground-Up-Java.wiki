@@ -10,7 +10,7 @@ The planned features for this project are many, however it is mostly worked on i
     - 11.14 Cylindrical camera implementation.
     - 15.10 Implement Blinn model highlights
     - 15.11 Implement Plastic material
-    - 16.5 Clip maps, book claims website will have sample code, it does not.  Should be able to do it anyway
+    - 16.5 (Partially Complete, Works only on objects that are not closed) Clip maps, book claims website will have sample code, it does not.  Should be able to do it anyway
     - 18.10 Surface area independent area light power
     - 21.15 Transformable area lights
     - 22.11 Implement Bounding Volume Hierarchy
@@ -28,14 +28,13 @@ The planned features for this project are many, however it is mostly worked on i
     - 29 Texture Image Features
         - 29.2 Mappings for tiling or partially mapping an image to an object
         - 29.3 Toroidal mapping (using parametric torus primitive this may not work well)
-        - 29.7 Semi-transparent earth. (Could be implemented as clip map, but says to see 31.17 which is a texture for material selection.
+        - 29.7 Semi-transparent earth. (See 31.17 which is a texture for material selection. Clip map will not work)
         - 29.10 (Partially Complete, JPEG, PNG, BMP, GIF (javax.imageio.ImageIO default readers) my own PPM reader implementation (Any BufferedImage)) Read other image types.
     - 30.9 Implement more checkered material classes.
     - 31 Procedural texture features
         - 31.15 Multiplicative texture.
         - 31.16 Texture chooser texture.
         - 31.17 31.15 and 31.16 for materials
-        - 31.30 Worley noise
 - Planned features, should be implemented, eventually
     - Global lighting for transparent objects.
     - Search external folder for BuildWorldFunction implementing classes. 
@@ -58,7 +57,8 @@ Completed:
 - 14.12 Change tone mapping from constant to user specified. This will be implemented with has-a relationship rather than inheritance as the exercise mentions.
 - 16.7 (Complete) optional shadow cast
 - 24.22 (Complete) Upgrade area light shade to work recursively. For reflective objects
-- 3.9, Error checking and handling. Currently program just prints exceptions which may not be visible to the 
+- 3.9, Error checking and handling. Currently program just prints exceptions which may not be visible to the user
 - 14.10 Same as 4.1
 - 4.1, Trace function 4.1: f(x,y)=1/2(1+sin(x^2y^2)) 
+- 31.30 Worley noise
 
