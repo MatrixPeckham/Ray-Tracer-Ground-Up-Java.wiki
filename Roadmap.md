@@ -37,7 +37,6 @@ The planned features for this project are many, however it is mostly worked on i
         - 31.17 31.15 and 31.16 for materials
 - Planned features, should be implemented, eventually
     - Global lighting for transparent objects.
-    - Search external folder for BuildWorldFunction implementing classes. 
     - Constructive Solid Geometry. This is possibly difficult and may require a rewrite of some vital interfaces.
     - Text file scene description. Needs a parser and a BuildWorldFunction implementation.  
 - Possible features, would like to have, but unlikely
@@ -61,4 +60,5 @@ Completed:
 - 14.10 Same as 4.1
 - 4.1, Trace function 4.1: f(x,y)=1/2(1+sin(x^2y^2)) 
 - 31.30 Worley noise
+- Search external folder for BuildWorldFunction implementing classes. 
 
