@@ -16,7 +16,6 @@ The planned features for this project are many, however it is mostly worked on i
     - 22.11 Implement Bounding Volume Hierarchy
     - 24 Reflective features
         - 24.7 Reflective material that does not have a direct lighting component    
-        - 24.19 Implement paraboloid. Book claims website will have sample, but it does not. 
     - 28 Dielectric features
         - 28.28 Glass of water with rounded bottom and rounded interior bottom
         - 28.34 Flat Bottomed fish bowl
@@ -61,4 +60,5 @@ Completed:
 - 4.1, Trace function 4.1: f(x,y)=1/2(1+sin(x^2y^2)) 
 - 31.30 Worley noise
 - Search external folder for BuildWorldFunction implementing classes. 
+- 24.19 (Complete) Implement paraboloid. Book claims website will have sample, but it does not. 
 
