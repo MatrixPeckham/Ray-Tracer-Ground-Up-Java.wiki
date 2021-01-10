@@ -10,7 +10,7 @@ This project is a Java port of the code from [Kevin Suffern's _Ray Tracing from 
 
 The project is intended to be downloaded mostly by developers learning how ray tracing works.  It does however run as a stand alone executable jar file.  The jar file, when run, opens a window with several menu bar items. To render an image, select a build function from the build function menu and select start from the render menu.
 
-The program recursively searches a package and sub-packages for all classes that implement the BuildWorldFunction interface. A [planned feature](./roadmap) is for the project to also search a specific folder for build functions as well.
+The program recursively searches a package and sub-packages for all classes that implement the BuildWorldFunction interface. It will also search in the Plugins folder for build functions as well. This feature is currently in source only.
 
 If a build function is not selected the last one loaded will be used.
 
